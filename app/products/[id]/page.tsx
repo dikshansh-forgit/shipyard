@@ -1,27 +1,49 @@
-// app/page.tsx
-import ProductCard from "../../components/ProductCard";
-import { products } from "../../data/products";
+// app/products/[id]/page.tsx
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { getProduct, products } from "../../data/products";
 
-export default function HomePage() {
+export function generateStaticParams() {
+  return products.map((product) => ({ id: product.id }));
+}
+
+export default async function ProductPage({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
+  const { id } = await params;
+  const product = getProduct(id);
+
+  if (!product) {
+    notFound();
+  }
+
   return (
     <main className="container">
-      <header className="hero">
-        <h1 className="hero-title">ShipYard</h1>
-        <p className="hero-sub">Gear for people who build, run, and explore.</p>
-      </header>
+      <Link href="/" className="back-link">
+        ← Back to catalog
+      </Link>
 
-      <section>
-        <div className="section-head">
-          <h2 className="section-title">All products</h2>
-          <span className="section-count">{products.length} items</span>
+      <article className="detail">
+        <div className="detail-art" style={{ background: product.accent }}>
+          <span className="detail-emoji">{product.emoji}</span>
         </div>
+        <div className="detail-body">
+          <span className="card-category">{product.category}</span>
+          <h1 className="detail-name">{product.name}</h1>
+          <p className="detail-tagline">{product.tagline}</p>
+          <span className="detail-price">${product.price}</span>
+          <p className="detail-desc">{product.description}</p>
 
-        <div className="grid">
-          {products.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
+          <h2 className="detail-specs-title">Specs</h2>
+          <ul className="detail-specs">
+            {product.specs.map((spec) => (
+              <li key={spec}>{spec}</li>
+            ))}
+          </ul>
         </div>
-      </section>
+      </article>
     </main>
   );
 }
