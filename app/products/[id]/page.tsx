@@ -1,4 +1,12 @@
-// app/products/[id]/page.tsx
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "ShipYard: Gear for builders, runners, and explorers",
+  description:
+    "Browse sneakers, audio, wearables, and gadgets in the ShipYard catalog.",
+};
+
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProduct, products } from "../../data/products";
