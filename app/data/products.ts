@@ -25,7 +25,7 @@ export const products: Product[] = [
     description:
       "A lightweight daily trainer with a springy foam midsole and a breathable knit upper.",
     specs: ["Knit upper", "Foam midsole", "320g per shoe", "Unisex sizing"],
-    image: "/products/wave-runner.jpg",
+    image: "/shipyard/products/wave-runner.jpg",
   },
   {
     id: "pulse-buds",
@@ -38,7 +38,7 @@ export const products: Product[] = [
     description:
       "Compact earbuds with active noise cancellation and an eight-hour battery.",
     specs: ["Active noise cancel", "8h battery", "USB-C case", "IPX4 sweatproof"],
-    image: "/products/pulse-buds.jpg",
+    image: "/shipyard/products/pulse-buds.jpg",
   },
   {
     id: "trail-stride",
@@ -51,7 +51,7 @@ export const products: Product[] = [
     description:
       "Built with deep rubber lugs and a water-repellent mesh shell for unpredictable weather.",
     specs: ["Vibram outsole", "Water-repellent", "Reinforced toe", "360g per shoe"],
-    image: "/products/trail-stride.jpg",
+    image: "/shipyard/products/trail-stride.jpg",
   },
   {
     id: "studio-cans",
@@ -64,7 +64,7 @@ export const products: Product[] = [
     description:
       "Plush memory-foam earcups paired with 40mm drivers for crisp vocals and zero ear fatigue.",
     specs: ["40mm drivers", "35h battery", "Bluetooth 5.3", "3.5mm wired mode"],
-    image: "/products/studio-cans.jpg",
+    image: "/shipyard/products/studio-cans.jpg",
   },
   {
     id: "chrono-band",
@@ -77,7 +77,7 @@ export const products: Product[] = [
     description:
       "Tracks heart rate, recovery, and GPS runs in a featherweight anodized aluminum frame.",
     specs: ["Built-in GPS", "10-day battery", "5ATM waterproof", "AMOLED display"],
-    image: "/products/chrono-band.jpg",
+    image: "/shipyard/products/chrono-band.jpg",
   },
   {
     id: "halo-ring",
@@ -90,7 +90,7 @@ export const products: Product[] = [
     description:
       "Titanium smart ring that monitors sleep stages, body temperature, and daily readiness.",
     specs: ["Grade-5 titanium", "7-day battery", "Waterproof 100m", "2.6g weight"],
-    image: "/products/halo-ring.jpg",
+    image: "/shipyard/products/halo-ring.jpg",
   },
   {
     id: "pocket-beam",
@@ -103,7 +103,7 @@ export const products: Product[] = [
     description:
       "Slip 10,000mAh of 45W PD power into your jacket pocket to top up laptops and phones.",
     specs: ["10,000mAh capacity", "45W USB-C PD", "LED charge meter", "195g weight"],
-    image: "/products/pocket-beam.jpg",
+    image: "/shipyard/products/pocket-beam.jpg",
   },
   {
     id: "key-deck-mini",
@@ -116,7 +116,7 @@ export const products: Product[] = [
     description:
       "Gasket-mounted typing feel with tactile switches and tri-mode wireless connectivity.",
     specs: ["65% layout", "Hot-swappable PCB", "PBT keycaps", "USB-C & Bluetooth"],
-    image: "/products/key-deck-mini.jpg",
+    image: "/shipyard/products/key-deck-mini.jpg",
   },
 ];
 
