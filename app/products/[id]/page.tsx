@@ -83,4 +83,4 @@ export default async function ProductPage({
       <Reviews productId={product.id} productName={product.name} />
     </main>
   );
-}
+}                    
